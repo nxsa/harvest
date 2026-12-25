@@ -1,0 +1,14 @@
+{
+  "name": "browser-design-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.23.0",
+  "engines": {
+    "node": ">=24.15.0 <25"
+  },
+  "scripts": {
+    "dev:extension": "pnpm --filter browser-design-toolkit-extension dev",
+    "dev:site": "pnpm --filter browser-design-toolkit-site dev",
+    "build": "pnpm --filter browser-design-toolkit-extension build && pnpm --filter browser-design-toolkit-site build"
+  }
+}
