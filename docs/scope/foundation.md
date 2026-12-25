@@ -5,7 +5,7 @@
 | # | Feature | Phase | Status |
 |---|---|---|---|
 | 1 | Stack and architecture | Foundation | in-progress |
-| 2 | Coding standards and tooling | Foundation | planned |
+| 2 | Coding standards and tooling | Foundation | done |
 | 3 | Local preferences model | Foundation | planned |
 | 4 | Extension design system | Foundation | planned |
 
@@ -21,14 +21,15 @@ Scaffold the accepted workspace so the extension and public site both build from
 * [ ] Test the scaffold: `/test stack and architecture`
 Spec 0001: [architecture decision](../specs/0001-extension-web-architecture/index.md) · code in `apps/extension` and `apps/site`
 
-### 2. Coding standards and tooling · planned
+### 2. Coding standards and tooling · done
 
 Capture conventions from the real scaffold, then add shared quality checks for both apps.
 **Done when:** root guidance describes the real codebase and lint, type, and test commands pass.
-* [ ] Capture conventions and tooling choices: `/audit`
-* [ ] Install the agreed tooling: `/develop tooling`
-* [ ] Verify the checks: `/check verify tooling`
-* [ ] Test the tooling: `/test tooling`
+* [x] Capture conventions and tooling choices: `/audit`
+* [x] Install the agreed tooling: `/develop tooling`
+* [x] Verify the checks: `/check verify tooling`
+* [x] Test the tooling: skipped by your choice; add meaningful tests with the first product feature
+code in `.github/workflows/ci.yml`, `eslint.config.mjs`, `playwright.config.ts`, `prettier.config.mjs`, `package.json`, and `apps/site/package.json`
 
 ### 3. Local preferences model · needs a decision · planned
 

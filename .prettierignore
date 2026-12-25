@@ -1,0 +1,12 @@
+node_modules/
+.pnpm-store/
+dist/
+.output/
+.astro/
+.wxt/
+coverage/
+playwright-report/
+test-results/
+.agents/
+.claude/
+pnpm-lock.yaml

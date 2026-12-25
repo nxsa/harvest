@@ -14,20 +14,10 @@ Tracer Bullet: prove a real path from user action through page access to a usefu
 
 ## Commands
 
-```bash
-# Install
-pnpm install --frozen-lockfile
-
-# Development
-pnpm dev:extension
-pnpm dev:site
-
-# Build
-pnpm build
-
-# Tests, after tooling setup
-pnpm test
-```
+- Install: `pnpm install --frozen-lockfile`
+- Development: `pnpm dev:extension`, `pnpm dev:site`
+- Build: `pnpm build`
+- Test: `pnpm test` and `pnpm test:e2e`
 
 ## Specs
 
@@ -46,7 +36,7 @@ Stored in `docs/specs/` as numbered Markdown files.
 
 ## Tooling
 
-Selected for setup: ESLint and Prettier; lint, format, and typecheck before commits; Vitest for logic, manual extension checks, and browser tests for the site; basic CI checks on push. Tool installation and scripts are not configured yet.
+Configured: ESLint and Prettier; `pnpm lint`, `pnpm format:check`, and `pnpm typecheck`; Vitest through `pnpm test`; Playwright through `pnpm test:e2e`; GitHub Actions runs quality checks on push. Test suites are currently empty, so add coverage with each feature.
 
 ## Git
 

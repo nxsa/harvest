@@ -9,6 +9,10 @@ dist/
 .wxt/
 coverage/
 *.tsbuildinfo
+playwright-report/
+test-results/
+.eslintcache
+.prettiercache
 
 # Local secrets and environment overrides
 .env
