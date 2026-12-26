@@ -18,7 +18,7 @@ The first release includes all fourteen documented extension tools and the core 
 
 ## Epic status
 
-1. [Foundation](foundation.md): the stack is decided. The scaffold is the next step.
+1. [Foundation](foundation.md): the scaffold builds and tooling is set up. Verify the extension in Chrome, then run its test gate.
 2. [Extension tools](extension.md): the first working path is activation and inspection, followed by the remaining tools.
 3. [Public site](site.md): build the core product pages and all English tool documentation.
 4. [Distribution](release.md): package and prepare the extension for the Chrome Web Store, then check other named Chromium browsers where their APIs permit.
