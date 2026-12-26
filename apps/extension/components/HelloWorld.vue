@@ -1,11 +1,9 @@
 <script lang="ts" setup>
-import { ref } from 'vue';
+import { shallowRef } from 'vue';
 
-defineProps({
-  msg: String,
-});
+defineProps<{ msg: string }>();
 
-const count = ref(0);
+const count = shallowRef(0);
 </script>
 
 <template>

@@ -1,3 +1,5 @@
+import { registerPreferencesHandlers } from '@/features/preferences/background';
+
 export default defineBackground(() => {
-  console.log('Hello background!', { id: browser.runtime.id });
+  registerPreferencesHandlers();
 });

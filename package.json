@@ -9,6 +9,23 @@
   "scripts": {
     "dev:extension": "pnpm --filter browser-design-toolkit-extension dev",
     "dev:site": "pnpm --filter browser-design-toolkit-site dev",
-    "build": "pnpm --filter browser-design-toolkit-extension build && pnpm --filter browser-design-toolkit-site build"
+    "build": "pnpm --filter browser-design-toolkit-extension build && pnpm --filter browser-design-toolkit-site build",
+    "lint": "pnpm exec eslint .",
+    "format": "pnpm exec prettier --write \"**/*.{astro,css,html,json,mjs,ts,vue,yaml,yml}\"",
+    "format:check": "pnpm exec prettier --check \"**/*.{astro,css,html,json,mjs,ts,vue,yaml,yml}\"",
+    "typecheck": "pnpm --filter browser-design-toolkit-extension compile && pnpm --filter browser-design-toolkit-site check",
+    "test": "pnpm exec vitest run --passWithNoTests",
+    "test:e2e": "pnpm --filter browser-design-toolkit-site build && pnpm exec playwright test --pass-with-no-tests"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-vue": "^10.14.0",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
   }
 }
